@@ -60,9 +60,9 @@ The CSV contains ten sample companies (IDs 101–110), each with an opening scor
 ## Four-member contribution plan
 
 1. **Models and history:** own `Models.h/.cpp`, client lifecycle, and doubly linked interaction history. 
-2. **CRM storage and recommendations:** own `CRMStorage.h/.cpp`, recursive BST, indexed heap, and scoring behavior. Usaid Bin Yasir 23i-5154
-3. **Referral analysis:** own `ReferralNetwork.h/.cpp`, adjacency list, and Dijkstra implementation. Umair Shehzad 24i-5017
-4. **Analytics and integration:** own `Analytics.h/.cpp`, benchmark and searches, plus `main.cpp`, seed data, CMake, and documentation. Shouzab Ali 24i-5157
+2. **CRM storage and recommendations:** own `CRMStorage.h/.cpp`, recursive BST, indexed heap, and scoring behavior. 
+3. **Referral analysis:** own `ReferralNetwork.h/.cpp`, adjacency list, and Dijkstra implementation.
+4. **Analytics and integration:** own `Analytics.h/.cpp`, benchmark and searches, plus `main.cpp`, seed data, CMake, and documentation.
 
 ## Division of Labour
 
