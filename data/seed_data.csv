@@ -1,0 +1,24 @@
+# CLIENT,id,name,company,deal value,score,stage,response,notes,timestamp
+CLIENT,101,Alice Morgan,Northstar Analytics,125000,85,NEGOTIATION,Demo,Requested a tailored product demonstration,2026-11-01
+CLIENT,102,Ben Carter,BluePeak Logistics,78000,70,PROPOSAL_SENT,Positive,Interested in a pilot for two regional teams,2026-11-03
+CLIENT,103,Cara Singh,Meridian Health,210000,62,PROPOSAL_SENT,Positive,Asked for security and compliance materials,2026-11-05
+CLIENT,104,Daniel Kim,Redwood Manufacturing,56000,45,QUALIFIED,No response,Follow-up email sent after discovery call,2026-11-08
+CLIENT,105,Elena Ruiz,Harbor Financial,330000,92,CLOSED_WON,Demo,Executive team requested a closing discussion,2026-11-10
+CLIENT,106,Faisal Ahmed,Vertex Retail,42000,28,QUALIFIED,No response,Shared a short case study by email,2026-11-12
+CLIENT,107,Grace Wilson,Atlas Education,97000,55,PROPOSAL_SENT,Positive,Requested pricing for a district rollout,2026-11-15
+CLIENT,108,Hassan Ali,Cloudline Energy,185000,38,QUALIFIED,Uninterested,Timing is not right; revisit next quarter,2026-11-17
+CLIENT,109,Ivy Chen,Silverline Media,64000,76,NEGOTIATION,Demo,Product walkthrough completed with operations lead,2026-11-20
+CLIENT,110,James Patel,Evergreen Foods,112000,18,LEAD,No response,Three attempts made; move to nurture sequence,2026-11-22
+# EDGE,from client id,to client id,friction 1-10 (directed)
+EDGE,101,102,2
+EDGE,102,103,3
+EDGE,103,105,2
+EDGE,101,104,4
+EDGE,104,105,3
+EDGE,106,102,2
+EDGE,107,103,4
+EDGE,107,109,2
+EDGE,109,105,3
+EDGE,108,104,5
+EDGE,110,106,2
+EDGE,110,107,4
